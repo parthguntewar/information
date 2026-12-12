@@ -5,11 +5,6 @@
     "license": "MIT",
     "require": {
         "php": ">=8.2",
-        "phpmailer/phpmailer": "*"
-    },
-    "autoload": {
-        "files": [
-            "includes/functions.php"
-        ]
+        "phpmailer/phpmailer": "^7.5"
     }
 }
