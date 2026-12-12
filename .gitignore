@@ -1,0 +1,14 @@
+# Environment secrets
+.env
+
+# Composer dependencies
+/vendor/
+
+# IDE / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log

@@ -1,0 +1,15 @@
+{
+    "name": "securevault/auth-portal",
+    "description": "SecureVault - Secure User Authentication and Account Management System in PHP and MySQL",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "phpmailer/phpmailer": "*"
+    },
+    "autoload": {
+        "files": [
+            "includes/functions.php"
+        ]
+    }
+}

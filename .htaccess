@@ -1,0 +1,7 @@
+# Disable directory browsing
+Options -Indexes
+
+# Block direct HTTP access to environment, SQL, and Composer files
+<FilesMatch "^\.(env|env\.example|gitignore|htaccess)$|^composer\.(json|lock)$|\.sql$">
+    Require all denied
+</FilesMatch>
